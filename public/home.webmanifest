@@ -1,0 +1,22 @@
+{
+  "name": "Kairos Legacy Home Buyers",
+  "short_name": "Kairos Legacy Home Buyers",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#14362f",
+  "theme_color": "#14362f",
+  "icons": [
+    {
+      "src": "/home-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/home-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
